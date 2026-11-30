@@ -1,1 +1,1 @@
-(https://github.com/AndrewNever/ono-tebe-nado-ad)
+https://github.com/AndrewNever/ono-tebe-nado-ad
